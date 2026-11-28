@@ -37,7 +37,7 @@ double calculate(char *input)
             operator_r = 'p';
             sscanf(input, "%lf %c %n %lf %c", &a, &operator, &len, &b, &operator_r);
             if (operator == 'g' && operator_r == 'p')
-            {e
+            {
                 break;
             }
         }
