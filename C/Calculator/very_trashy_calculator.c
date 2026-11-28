@@ -121,10 +121,14 @@ double calculate(char *input)
     return result;
 }
 
-int main()
-{
-    char buffer[256];
-    scanf("%255s", buffer);
+int main(int argc, char **argv) {
+    char *buffer = NULL;
+    if (argc == 2)
+        buffer = argv[1]
+    else {
+        buffer = malloc(256 * sizeof(char));
+        scanf("%255s", buffer);
+    }
     double output = calculate(buffer);
     printf("%6f\n", output);
     return 0;
